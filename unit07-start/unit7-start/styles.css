@@ -29,12 +29,40 @@ header p {
 
 /* small screen navigation*/
 @media only screen and (max-width: 600px) {
-
-    
+    NAV UL {
+        margin: 0;
+        padding: 0;
+    }
+    nav a {
+        display: block;
+        text-align: center;
+        padding: .8rem;
+        color: #8c5018;
+        text-decoration: none;
+        border-bottom: solid 1px #eee;
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+    nav .active a {
+        background-color: #8c5018;
+        color: white;
+        background-image: linear-gradient(to bottom, #8b5022, #663b19);
+    }
 
 } /* end small screens*/
 
 /* LARGE SCREEN NAVIGATION*/
+@media only screen and (max-width: 601px) {
+  nav {
+        border-top: solid 1px #E0E6E6;
+    }
+
+}   /*end small screens*/
+
+
+
+
+
 nav {
     border-top: solid 1px #E0E6E6;
     
