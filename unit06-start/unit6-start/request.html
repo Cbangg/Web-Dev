@@ -1,0 +1,48 @@
+<main>
+  <h1>Request a Custom Quote</h1>
+  <form method="get" action="thanks.html" class="myForm">
+    <link rel="stylesheet" href="request.css">
+    
+   
+    <fieldset>
+      <legend>Contact Information</legend>
+      <label>Full Name* <input type="text" name="fullname" required></label>
+      <label>Email Address* <input type="email" name="email" required></label>
+      <label>Phone Number* <input type="tel" name="phone" required placeholder="555-555-5555"></label>
+    </fieldset>
+
+   
+    <fieldset>
+      <legend>Project Details</legend>
+      <p>Preferred Contact Method:</p>
+      <label><input type="radio" name="contact_method" value="email"> Email</label>
+      <label><input type="radio" name="contact_method" value="phone"> Phone Call</label>
+      <label><input type="radio" name="contact_method" value="text"> Text Message</label>
+
+      <label>Service Package
+        <select name="package">
+          <option value="">Please Select</option>
+          <option value="basic">Basic Package</option>
+          <option value="standard">Standard Package</option>
+          <option value="premium">Premium Package</option>
+        </select>
+      </label>
+    </fieldset>
+
+   
+    <fieldset>
+      <legend>Additional Options</legend>
+      <label><input type="checkbox" name="rush" value="yes"> Rush Delivery</label>
+      <label><input type="checkbox" name="warranty" value="yes"> Extended Warranty</label>
+      <label><input type="checkbox" name="newsletter" value="yes"> Subscribe to Updates</label>
+
+      <label>Special Instructions
+        <textarea name="comments"></textarea>
+      </label>
+    </fieldset>
+
+    <input type="submit" value="Submit Request">
+    
+  </form>
+</main>
+
